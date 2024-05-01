@@ -44,6 +44,9 @@ Refer to the following commits:
 `sudo apt-get install gstreamer1.0-gtk3`
 
 # Testing
+### Setup
+The sender has the camera located at /dev/video0 as source and sinks to the IP address of the other Raspberry Pi. The receiving Raspberry Pi has UDP port 5200 as source and sinks to the screen (autovideosink).
+
 * The following command can be used to test the gstreamer installation:
 
 `gst-launch-1.0 videotestsrc ! videoconvert ! autovideosink`
@@ -74,3 +77,5 @@ Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
 `gst-launch-1.0 -v udpsrc port=5200 ! application/x-rtp, media=video, clock-rate=90000, payload=96 ! rtpjpegdepay ! jpegdec ! videoconvert ! autovideosink`
 
 **Output:**
+
+Note: Based on the testing, it is identified that something related to display configuration is missing. Because of which, the client uses Raspbian OS instead of the buildroot image to display the camera feed in a window.
