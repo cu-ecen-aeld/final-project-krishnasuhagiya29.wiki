@@ -78,4 +78,4 @@ Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
 
 **Output:**
 
-Note: Based on the testing, it is identified that something related to display configuration is missing. Because of which, the client uses Raspbian OS instead of the buildroot image to display the camera feed in a window.
+**Note**: Based on the testing, it is identified that something related to display configuration is missing. Because of which, the client uses Raspbian OS instead of the buildroot image to display the camera feed in a window (autovideosink).
