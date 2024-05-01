@@ -25,3 +25,4 @@ The demo video demonstrates:
 * Explored and understood how the OCR engine can be used to extract the data from the images
 
 # References
+* https://github.com/h/pytesseract
