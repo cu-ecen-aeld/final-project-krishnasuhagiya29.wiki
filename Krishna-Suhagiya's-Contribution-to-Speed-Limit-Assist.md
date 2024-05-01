@@ -18,7 +18,7 @@ The demo video demonstrates:
 * How to run the project demo with the above implementation and the [client](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist) implementation
 
 # Challenges
-* Enabling the gstreamer option took longer than expected due to some missing display related configuration. Could have explored more about saving the stream as a file. 
+* Had to switch to using the OCR as enabling the gstreamer option took longer than expected. Some display related configuration was missing. Could have explored more about saving the stream as a file. 
 
 # Lessons Learnt
 * Explored a video streaming platform like gstreamer
