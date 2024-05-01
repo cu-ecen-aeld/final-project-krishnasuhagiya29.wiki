@@ -47,14 +47,14 @@ Refer to the following commits:
 
 # Testing
 ### Setup
-The sender has the camera located at /dev/video0 as source and sinks to the IP address of the other Raspberry Pi. The receiving Raspberry Pi has UDP port 5200 as source and sinks to the screen (autovideosink).
+The sender has the logitech C270 camera located at /dev/video0 as source and sinks to the IP address of the other Raspberry Pi. The receiving Raspberry Pi has UDP port 5200 as source and sinks to the screen (autovideosink).
 
-* The following command can be used to test the gstreamer installation:
+* The following command can be used to test the gstreamer installation on the client:
 
 `gst-launch-1.0 videotestsrc ! videoconvert ! autovideosink`
 
 **Output:**
-* The following command can be used to get the information about the resolution, FPS and formats supported by the camera:
+* The following command can be used on the server to get the information about the resolution, FPS and formats supported by the camera:
 
 `v4l2-ctl --list-formats-ext -d /dev/video0`
 
