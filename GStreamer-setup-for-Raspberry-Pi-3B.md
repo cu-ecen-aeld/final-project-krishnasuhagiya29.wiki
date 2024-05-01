@@ -12,6 +12,21 @@ Debian version: 12 (bookworm)
 Size: 1,105MB
 
 # Setup Steps
+## Server
+The buildroot image is built by referring to the following pages:
+https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds
+https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
+
+After verifying the basic image built with the above commands, various configurations related to gstreamer are enabled from the menuconfig.
+Refer to the following commits:
+* https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/06377bc79c204a1a02e8add810617abc6db69fe7
+* https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/b62ec1ff254d5d5cb761954153e7f79551ad96bf
+* https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/e6eea2306f36b894ba8d6a37da579b54a82ffce9
+* https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/942b8b26024366447392374c1eed1faddabb7c3c
+* https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/c544c1bc0b8890f445331b1911d246c183fec63d
+* https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/67803ac0166ae7db9719fdf76216f70ae5dbbe6f
+
+## Client
 `sudo apt-get install libx264-dev libjpeg-dev`
 
 `sudo apt-get install libgstreamer1.0-dev`
@@ -49,6 +64,8 @@ The steps are provided below to use UDP based streaming. Both the Raspberry Pis 
 * The following command can be used on the server Raspberry Pi by choosing one supported configuration of width, height and framerate to start the streaming of camera feed:
 
 `gst-launch-1.0 -v v4l2src device=/dev/video0 num-buffers=-1 ! video/x-raw, width=1280, height=720, framerate=10/1 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink host=192.168.178.84 port=5200`
+
+Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
 
 **Output:**
 
