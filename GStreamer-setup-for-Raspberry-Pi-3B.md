@@ -83,3 +83,6 @@ Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
 **Output:**
 
 **Note**: Based on the testing, it is identified that something related to display configuration is missing in the buildroot. Because of which, the Raspbian OS is used on the client instead of the buildroot image to be able to display the camera feed in a window (autovideosink). The client can be built with the the custom buildroot image instead of the Raspbian OS and used in the same setup by fixing the display configuration.
+
+# References
+https://qengineering.eu/install-gstreamer-1.18-on-raspberry-pi-4.html
