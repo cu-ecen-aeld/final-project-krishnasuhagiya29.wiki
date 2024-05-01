@@ -3,8 +3,10 @@ This page is created to setup the gstreamer support on Raspberry Pi 3B+.
 
 # Introduction
 The main purpose of this exercise is to use the gstreamer in the client-server environment with two Raspberry Pi's and Logitech C270 camera.
-### Server: Custom builroot image built for Raspberry Pi
-### Client: Raspberry Pi OS with desktop
+
+**Server:** Custom builroot image built for Raspberry Pi
+
+**Client:** Raspberry Pi OS with desktop
 Release date: March 15th 2024
 System: 64-bit
 Kernel version: 6.6
