@@ -12,6 +12,7 @@ The demo video is available at
 
 The demo video demonstrates:
 * The python script implementation using pytesseract and PIL (Python Imaging Library)
+   * pytesseract is a Python wrapper for Tesseract OCR, which is an open-source optical character recognition engine. It allows us to extract text from images using Tesseract OCR directly from the Python code.
    * The Python Imaging Library (PIL) is a library for opening, manipulating, and saving many different image file formats. It provides a wide range of image processing capabilities, including resizing, cropping, rotating, filtering, and more.
 * OpenCV library displaying the image frames on the client side.
 * Application showing work with GPIO for LED with I2C Ultrasonic sensor configured.
