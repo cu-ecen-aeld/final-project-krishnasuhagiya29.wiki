@@ -2,6 +2,8 @@
 This page is created to setup the gstreamer support on Raspberry Pi 3B+.
 
 # Introduction
+GStreamer is a framework for creating streaming media applications. Refer to [link](https://gstreamer.freedesktop.org/) for more information.
+
 The main purpose of this exercise is to use the gstreamer in the client-server environment with two Raspberry Pi's and Logitech C270 camera.
 
 **Server:** Custom builroot image built for Raspberry Pi
