@@ -56,7 +56,7 @@ The sender has the camera located at /dev/video0 as source and sinks to the IP a
 
 `v4l2-ctl --list-formats-ext -d /dev/video0`
 
-Note: Replace /dev/video0 with the video device detected.
+Note: Replace /dev/video0 with the number of the video device detected.
 
 **Output:**
 ![camera_formats](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/assets/144068129/2ab357f0-9905-4f2a-8aeb-d04cff921db8)
