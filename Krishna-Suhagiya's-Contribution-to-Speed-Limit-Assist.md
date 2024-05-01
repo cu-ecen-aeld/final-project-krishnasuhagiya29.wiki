@@ -8,6 +8,14 @@ The project, titled "Speed Limit Assist," aims to develop a prototype system to 
 * Additional activities: Enabled and verified the gstreamer in a client-server setup with two Raspberry Pi's. More information is available at [GStreamer setup for Raspberry Pi 3B+](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/GStreamer-setup-for-Raspberry-Pi-3B)
 
 # Video Outline
+The demo video is available at 
+
+The demo video demonstrates:
+* The python script implementation using pytesseract and PIL (Python Imaging Library)
+   * The Python Imaging Library (PIL) is a library for opening, manipulating, and saving many different image file formats. It provides a wide range of image processing capabilities, including resizing, cropping, rotating, filtering, and more.
+* OpenCV library displaying the image frames on the client side.
+* Application showing work with GPIO for LED with I2C Ultrasonic sensor configured.
+
 # Challenges
 # Lessons Learnt
 # References
