@@ -12,13 +12,14 @@ The demo video is available at
 
 The demo video demonstrates:
 * The python script implementation using pytesseract and PIL (Python Imaging Library)
-   * pytesseract is a Python wrapper for Tesseract OCR, which is an open-source optical character recognition engine. It allows us to extract text from images using Tesseract OCR directly from the Python code.
-   * The Python Imaging Library (PIL) is a library for opening, manipulating, and saving many different image file formats. It provides a wide range of image processing capabilities, including resizing, cropping, rotating, filtering, and more.
+    * pytesseract is a Python wrapper for Tesseract OCR, which is an open-source optical character recognition engine. It allows us to extract text from images using Tesseract OCR directly from the Python code.
+    * The Python Imaging Library (PIL) is a library for opening, manipulating, and saving many different image file formats. It provides a wide range of image processing capabilities, including resizing, cropping, rotating, filtering, and more.
 * The server application implementation
 * How to run the project demo with the above implementation and the [client](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist) implementation
 
 # Challenges
-* Had to switch to using the OCR as enabling the gstreamer option took longer than expected. Some display related configuration was missing. Could have explored more about saving the stream as a file. 
+* Had to switch to using the OCR due to time crunch as enabling the gstreamer option took longer than expected. 
+    * autovideosink option was not fully functional due to some missing display related configuration. Could have explored more about filesink option. 
 
 # Lessons Learnt
 * Explored a video streaming platform like gstreamer
