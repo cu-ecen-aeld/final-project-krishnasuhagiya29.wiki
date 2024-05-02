@@ -21,7 +21,25 @@ The buildroot image is built by referring to the following pages:
 https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds
 https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
 
-After verifying the basic image built with the above commands, various configurations related to gstreamer and the dependent configurations are enabled from the menuconfig.
+After verifying the basic image built with the above commands, various configurations related to gstreamer and the dependent configurations are enabled from the menuconfig. The buildroot configuration corresponding to the yocto packages referenced  are:
+* gstreamer1.0-plugins-ugly:
+* * BR2_PACKAGE_GST1_PLUGINS_UGLY
+* * BR2_PACKAGE_GST1_PLUGINS_BAD_PLUGIN_X264
+* * BR2_PACKAGE_GST1_PLUGINS_BAD_PLUGIN_VOAACENC
+* * BR2_PACKAGE_GST1_PLUGINS_BAD_PLUGIN_RTMP2
+* * BR2_PACKAGE_GST1_PLUGINS_BAD_PLUGIN_RTMP
+
+* gstreamer1.0-plugins-bad:
+* * BR2_PACKAGE_GST1_PLUGINS_BAD_PLUGIN_V4L2CODECS
+* * BR2_PACKAGE_GST1_PLUGINS_BAD_PLUGIN_AUTOCONVERT
+
+* gstreamer1.0-plugins-bad:
+* * BR2_PACKAGE_GST1_PLUGINS_GOOD_PLUGIN_V4L2
+* * BR2_PACKAGE_GST1_PLUGINS_GOOD_PLUGIN_V4L2_PROBE
+* * BR2_PACKAGE_GST1_PLUGINS_GOOD_JPEG
+* * BR2_PACKAGE_GST1_PLUGINS_GOOD_PLUGIN_ALPHA
+* * BR2_PACKAGE_GST1_PLUGINS_GOOD_PLUGIN_AUTODETECT
+
 Refer to the following commits:
 * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/06377bc79c204a1a02e8add810617abc6db69fe7
 * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/b62ec1ff254d5d5cb761954153e7f79551ad96bf
