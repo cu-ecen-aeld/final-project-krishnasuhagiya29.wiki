@@ -102,10 +102,6 @@ Note: Replace 10.0.0.15 with the client Raspberry Pi's IP address
 **Output:**
 ![IMG_1365](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/074b762b-1ed3-4edd-908d-2f52707779d9)
 
-### Video
-
-The video for the testing can be found at 
-
 **Note**: Based on the testing, it is identified that something related to display configuration is missing in the buildroot. Because of which, the Raspbian OS is used on the client instead of the buildroot image to be able to display the camera feed in a window (autovideosink). The client can be built with the the custom buildroot image instead of the Raspbian OS and used in the same setup by fixing the display configuration.
 
 # References
