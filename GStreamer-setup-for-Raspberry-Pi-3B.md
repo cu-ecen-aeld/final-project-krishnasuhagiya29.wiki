@@ -68,19 +68,25 @@ Note: Replace /dev/video0 with the number of the video device detected.
 There are many types of streaming possible with GStreamer. UDP and TCP are most used to connect two devices. The name of the streaming refers to the Ethernet protocol used.
 The steps are provided below to use UDP based streaming. Both the Raspberry Pis are connected to the same network.
 
-* The following command can be used on the server Raspberry Pi by choosing one supported configuration of width, height and framerate to start the streaming of camera feed:
+* The following command can be used on the server Raspberry Pi by choosing any of the supported width, height and framerate configuration to start the streaming of camera feed:
 
-`gst-launch-1.0 -v v4l2src device=/dev/video0 num-buffers=-1 ! video/x-raw, width=1280, height=720, framerate=10/1 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink host=192.168.178.84 port=5200`
+`gst-launch-1.0 -v v4l2src device=/dev/video0 num-buffers=-1 ! video/x-raw, width=1280, height=720, framerate=10/1 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink host=10.0.0.15 port=5200`
 
-Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
+Note: Replace 10.0.0.15 with the client Raspberry Pi's IP address
 
 **Output:**
+![image](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/2af7fe31-01c7-4665-b0ed-a748d252e035)
 
 * The following command can be used on the client Raspberry Pi to stream the camera feed received from the server 
 
 `gst-launch-1.0 -v udpsrc port=5200 ! application/x-rtp, media=video, clock-rate=90000, payload=96 ! rtpjpegdepay ! jpegdec ! videoconvert ! autovideosink`
 
 **Output:**
+![IMG_1365](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/074b762b-1ed3-4edd-908d-2f52707779d9)
+
+### Video
+
+The video for the testing can be found at 
 
 **Note**: Based on the testing, it is identified that something related to display configuration is missing in the buildroot. Because of which, the Raspbian OS is used on the client instead of the buildroot image to be able to display the camera feed in a window (autovideosink). The client can be built with the the custom buildroot image instead of the Raspbian OS and used in the same setup by fixing the display configuration.
 
