@@ -93,14 +93,14 @@ The steps are provided below to use UDP based streaming. Both the Raspberry Pis 
 Note: Replace 10.0.0.15 with the client Raspberry Pi's IP address
 
 **Output:**
-![image](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/2af7fe31-01c7-4665-b0ed-a748d252e035)
+![327215134-2af7fe31-01c7-4665-b0ed-a748d252e035](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/assets/144068129/d6c66ac6-32d2-4623-b876-21873bf9a72d)
 
 * The following command can be used on the client Raspberry Pi to stream the camera feed received from the server 
 
 `gst-launch-1.0 -v udpsrc port=5200 ! application/x-rtp, media=video, clock-rate=90000, payload=96 ! rtpjpegdepay ! jpegdec ! videoconvert ! autovideosink`
 
 **Output:**
-![IMG_1365](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/074b762b-1ed3-4edd-908d-2f52707779d9)
+![327216254-074b762b-1ed3-4edd-908d-2f52707779d9](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/assets/144068129/f5e648e0-344c-4d79-916c-2a828723db1a)
 
 **Note**: Based on the testing, it is identified that something related to display configuration is missing in the buildroot. Because of which, the Raspbian OS is used on the client instead of the buildroot image to be able to display the camera feed in a window (autovideosink). The client can be built with the the custom buildroot image instead of the Raspbian OS and used in the same setup by fixing the display configuration.
 
